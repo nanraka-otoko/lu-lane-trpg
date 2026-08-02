@@ -256,7 +256,8 @@
 
 ---
 
-## アクセサリ・魔導書・聖典のデータ
+## アクセサリ・魔導書・聖典・かばんのデータ
 
 ### [アクセサリ - 33-accessory](./33-accessory.md)
 ### [魔導書・聖典 - 34-grimoire-scripture](./34-grimoire-scripture.md)
+### [かばん / ベルト / ポーチ - 35-bag](./35-bag.md)
